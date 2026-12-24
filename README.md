@@ -30,9 +30,10 @@ An interactive command-line Mad Libs generator written in Python. It ships with 
    ```
 
 ## How to Play
-*Launch the script to view the intro and instructions.
-*Pick a story number (1–18) from the menu.Fill in each requested part of speech, number, or name.
-*Read the generated story, then pick another round or enter 19 to exit.
+* Launch the script to view the intro and instructions.
+* Pick a story number (1–18) from the menu.
+* Fill in each requested part of speech, number, or name.
+* Read the generated story, then pick another round or enter 19 to exit.
 
 ## Stories
 

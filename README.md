@@ -3,12 +3,16 @@
 
 <img width="1344" height="756" alt="871f3070-114e-4992-8489-1774bd496b68" src="https://github.com/user-attachments/assets/e6612808-b969-42fb-8573-b66ea4477f75" />
 
-
 # Python-Mad-Libs
+
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Status](https://img.shields.io/badge/Status-Active-success)](#features)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](#license)
+
+An interactive command-line Mad Libs generator written in Python. It ships with **18 humorous stories** across tech, dating, office burnout, casinos, and late-night chaos, complete with a repeatable menu loop and basic non-numeric input protection.
 
 </div>
 
-An interactive command-line Mad Libs generator written in Python. It ships with **18 humorous stories** across tech, dating, office burnout, casinos, and late-night chaos, complete with a repeatable menu loop and basic non-numeric input protection.
 
 ## Features
 
